@@ -18,6 +18,9 @@ It is designed by AYCHDeveloper for global users. It's features are of compliant
 
 [FAQs](https://github.com/EFSCOIN/EFSdocument/wiki/FAQs).
 
+[FAQs4Tech]
+(https://github.com/EFSCOIN/EFSdocument/wiki/FAQs4Tech/).
+
 [Configuration](https://github.com/EFSCOIN/EFSdocument/wiki/Configuration/).
 
 [WhitePage](https://github.com/EFSCOIN/EFSdocument/wiki/WhitePage).
