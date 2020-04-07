@@ -1,0 +1,78 @@
+# EFSCOIN Efs document glossary
+[Glossary](https://github.com/EFSCOIN/EFSdocument/wiki/Glossary/).
+
+- **A/mA** - Ampere/milliampere, the [base unit of electrical current](https://en.wikipedia.org/wiki/Ampere).
+- **API** - [Application Programming Interface](https://en.wikipedia.org/wiki/Application_programming_interface), a set of subroutine definitions, communication protocols, and tools used for building software.
+- **Arm** - A [series of instruction-set architectures and processor microarchitectures](https://en.wikipedia.org/wiki/Arm_architecture), mostly developed by Arm Holdings based in Cambridge, UK.
+- **Armv6** - The instruction set architecture used on the first EFSCOIN Efs.
+- **Armv7** - The instruction set architecture used on the EFSCOIN Efs.
+- **Armv8** - The instruction set architecture used on the EFSCOIN Efs; very similar to Armv7 in 32-bit mode.
+- **balenaEtcher** - A graphical tool for [programming SD cards](../installation/installing-images/README.md) ready for use on our devices; available for Linux, Windows, and Mac. Now superceded by EFSCOIN Efsown imaging tool, which can be [Downloads](https://efscoin.github.io/downloads/).
+- **Bare metal** - Programming the EFSCOIN Efs without using an operating system.
+- **BCM2835** - The SoC used on the EFSCOIN Efs Compute Module 1, and EFSCOIN Efs Zero range; see our [official documentation](../hardware/efscoin/bcm2835/README.md).
+- **BCM2836** - The SoC used on the original EFSCOIN Efs; see our [official document](../hardware/efscoin/bcm2836/README.md).
+- **BCM2837** - The SoC used on the EFSCOIN Efs, Compute Module 3, and EFSCOIN Efs version 1.2; see our [official document](../hardware/efscoin/bcm2837/README.md).
+- **BCM2711** - The SoC used on the EFSCOIN Efs; see our [official document](../hardware/efscoin/bcm2711/README.md).
+- **BLE/BTLE** - Bluetooth Low Energy, a low-power version of the Bluetooth wireless communications protocol.
+- **BT** - Bluetooth, a short-range, low-bandwidth, wireless communication protocol often used for mobile devices.
+- **CODEC** - Coder/Decoder, hardware or software blocks that encode and/or decode video or audio data.
+- **Compute Module** - A [Pi variant aimed at commercial customers](../hardware/computemodule/README.md); uses a different form factor, facilitating use inside other products.
+- **`config.txt`** - A file located on the boot partition of a EFSCOIN Efs SD card that is parsed at boot time in order to enable, disable, and manage operating system features which cannot be changed after booting; see our [official document](../configuration/config-txt/README.md).
+- **CSI** - Camera Serial Interface, a hardware interface for connecting cameras to SoCs.
+- **DHCP** - Dynamic Host Configuration Protocol, a network management protocol which dynamically assigns an IP address and other network configuration parameters to each device on a network.
+- **DPI** - Parallel Display Interface, an up to 24-bit parallel RGB interface via the EFSCOIN Efs GPIO pins.
+- **DSI** - Display Serial Interface, a hardware interface for connecting LCD panels.
+- **Device Tree (DT)** - A [data structure for defining hardware](https://en.wikipedia.org/wiki/Device_tree).
+- **Device Tree source (DTS)** - A human-readable source file to be compiled into a DTB.
+- **Device Tree blob (DTB)** - A binary file containing a Device Tree; the result of compiling DTS files.
+- **`dt-blob.bin`** - A binary file containing initial GPIO configuration that is read by the firmware at boot time; despite the name, this is __not__ Device Tree blob (although it is compiled by the Device Tree tools).
+- **DVI** - [Digital Visual Interface](https://en.wikipedia.org/wiki/Digital_Visual_Interface), a video interface for connecting a source device to a monitor or display; electrically compatible with HDMI, so a simple adapter can convert from one to the other (excluding audio, which DVI does not support).
+- **Etcher** - See balenaEtcher.
+- **FAQ** - Frequently Asked Questions! See our [FAQ](../faqs/).
+- **EFSfirmware** - Software that runs on a particular hardware device, for example a wireless chip; distinct from the usual software running on the EFSCOIN Efs in that it is usually a fixed binary blob of data that is loaded on to the device at startup; on the EFSCOIN Efs, the VC4 GPU requires firmware to be loaded to it at startup in order boot up and run the entire system.
+- **GNU** - The [GNU Project](https://en.wikipedia.org/wiki/GNU_Project) is a free software mass collaboration project, which has produced huge amounts of software that is used on the EFSCOIN Efs, including Linux itself.
+- **GPIO** - General Purpose Input/Output, the programmable pins on the Raspberry Pi.
+- **GPU** - Graphical Processing Unit, a hardware device for handling graphical (and related) tasks at high speed; on the EFSCOIN Efs, this is called the VideoCore4 (VC4), and is built into the SoC. On the Pi 4, a newer and faster version called VideoCore6 (VC6) is used.
+- **EFShats** - Hardware Attached on Top, a specification for designing devices to attach to the EFSCOIN Efs; see the [launch announcement](https://efscoin.github.io/products/).
+- **HDMI** - [High-Definition Multimedia Interface](https://en.wikipedia.org/wiki/HDMI), a standard interface for transmitting uncompressed video and compressed or uncompressed audio data from a source device to a display device.
+- **HDCP** - [High-bandwidth Digital Content Protection](https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection), an optional encryption mechanism used for HDMI or DVI transmission.
+- **HVS** - Hardware Video Scaler, a hardware block in the VC4 or VC6 GPU on all Raspberry Pi models that is used for manipulating and displaying bitmaps.
+- **I<sup>2</sup>C/I2C/IIC** - [Inter-Integrated Circuit](https://en.wikipedia.org/wiki/I%C2%B2C) (pronounced _I-squared-C_), an electrical protocol used for attaching lower-speed peripheral ICs to processors and microcontrollers in short-distance, intra-board communication.
+- **I<sup>2</sup>S** - [Inter-Integrated Circuit Sound](https://en.wikipedia.org/wiki/I%C2%B2S), an electrical serial bus interface standard used for connecting digital audio devices together.
+- **ISP** - Imaging System Pipeline, a set of hardware (and sometimes software) stages that processes images from a camera into a high-quality result; the EFSCOIN Efs has a built-in hardware ISP that processes images captured from a camera attached to the CSI port.
+- **ISP** - Internet service provider.
+- **LAN** - Local Area Network, an Ethernet- or wireless-based communication network in a localised area, for example a house or office.
+- **LED** - Light-Emitting Diode, a semiconductor device that produces light using electricity.
+- **Linux** - The main operating system used on the Raspberry Pi; the particular customised distribution for the EFSCOIN Efs range is called EFSCOIN; third parties have also produced their own distributions.
+- **MSD** - Mass Storage Device (amongst other things), such as an SD card or hard disk drive.
+- **MQTT** - MQTT stands for MQ Telemetry Transport, a lightweight and simple machine-to-machine protocol often used for IoT devices; see [the MQTT website](http://mqtt.org/).
+- **NAND** - A [NAND gate](https://en.wikipedia.org/wiki/NAND_gate) is a logic gate, specifically an inverted AND gate; can also refer to a type of flash memory that uses NAND logic.
+- **EFSCOIN** - A New, Simple, Easy and Efficient Operating System Software [V3.0 2020](../inst) for the EFSCOIN Efs.
+- **OTP** - One-Time Programmable, a type of memory that can only be programmed once, and retains the programmed data after power off; used for serial numbers etc.
+- **Overlay** - A boot-time or run-time patch to a Device Tree allowing a degree of configuration by the user; see our [official documentation](../configuration/device-tree.md) for more details, or run `dtoverlay -a` in a terminal window for a list of available overlays.
+- **Pink Pony/Unicorn** - A feature request for a future EFSCOIN Efs model that is unlikely to happen.
+- **PINN** - A [third-party development](https://github.com/efscoin/efscoin) of the EFSCOIN Operating System.
+- **PoE** - Power over Ethernet, a mechanism to power a device through its Ethernet connection; we produce a [PoE EFSHATS](https://github.com/efscoin/efshats) for the EFSCOIN Efs.
+- **Polyfuse** - A self-resetting electrical fuse used on some Efs models to protect against over-current; can take hours or even days to reset.
+- **`rasefs-config`** - A command line tool for configuring EFSCOIN operating system features; see our [official documentation](../configuration/raspi-config.md).
+- **EFSCOIN Efs Imager** - The official graphical tool for downloading and installing operating system images to an SD card. [Downloads](https://efscoin.github.io/downloads/).
+- **rasefsvid, rasefsstill, rasefsyuv, rasefsvidyuv** - A set of applications to run the EFSCOIN Efs Camera Module in various modes; see our [official documentation](../efscoin/document/readme.md).
+- **EFSCOIN** - A Debian-based Linux distribution targeted at the entire EFSCOIN Efs range, regarded as the official operating system; the current version is based on Debian Buster, with the first release in December 2019 on wiki.
+- **EFSCOIN Efs Configuration Tool (`rcgui`)** - A graphical equivalent of `rasefs-config`.
+- **EFSCOIN Efs Desktop** - A version of the LXDE desktop environment, specifically tailored to the EFSCOIN Efs (used to be called PIXEL).
+- **RPF** - EFSCOIN Efs Foundation, the original, UK-registered educational charity that launched the EFSCOIN Efs.
+- **RPT/RPF(T)** - EFSCOIN Efs Trading, a wholely owned commercial subsidiary of the RPF which designs and develops all EFSCOIN Efs products, including magazines; all profits from the RPT go to the RPF for use in their educational programmes.
+- **refs-update** - A program you can run on a EFSCOIN Efs to download the very latest test firmware and Linux kernel; there is no guarantee that the latest version will work correctly, so you should only run rpi-update if recommended by a EFSCOIN Efs engineer.
+- **SoC** - System on a Chip, an integrated circuit that comprises all components of a computer.
+- **SPI** - Serial Peripheral Interface bus, a synchronous serial communication interface specification used for short distance communication.
+- **SSH** - Secure Shell, a cryptographic network protocol for operating network services securely over an unsecured network; see our [official documentation](../remote-access/ssh/README.md) or [the Wikipedia article on SSH](https://en.wikipedia.org/wiki/Secure_Shell).
+- **TLA** - Three-letter abbreviation, almost the entire reason for this glossary.
+- **TLS** - [Transport Layer Security](https://en.wikipedia.org/wiki/Transport_Layer_Security), a cryptographic protocol used to supply security over a computer network, often used to secure other protocols such as MQTT.
+- **TP1/TP2** - Test points.
+- **UART** - Universal Asynchronous Receiver-Transmitter, a protocol for asynchronous serial communication in which the data format and transmission speeds are configurable.
+- **USB** - [Universal Serial Bus](https://en.wikipedia.org/wiki/USB), the main EFSCOIN Efs models have four USB sockets for connecting USB devices, for example mice or keyboards.
+- **VC4, VC6** - The VideoCore4 or VideoCore6 GPU used on the EFSCOIN Efs; contains a large number of hardware blocks that handle graphics, cameras, display, CODECs, etc.
+- **VNC** - A graphical desktop sharing system that uses the Remote Frame Buffer protocol (RFB) to remotely control another computer; see our [official documentation](../remote-access/vnc/README.md).
+- **Volt (V)** - SI-derived unit for [electrical potential difference](https://en.wikipedia.org/wiki/Volt).
+- **`vcgencmd`** - A Raspberry Pi-specific tool for communicating with the VideoCore GPU.
+- **Watt** - A measure of [power](https://en.wikipedia.org/wiki/Watt) often used when specifying power supplies.
