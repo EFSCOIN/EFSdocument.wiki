@@ -24,7 +24,7 @@ It is designed by AYCHDeveloper for global users. It's features are of compliant
 
 [WhitePage](https://github.com/EFSCOIN/EFSdocument/wiki/WhitePage).
 
-[CONTRIBUTING](https://github.com/efscoin/document/contributing.md/).
+[CONTRIBUTING](https://github.com/efscoin/efsdocument/contributing.md/).
 
 [LICENSE AGPL-3.0 International](https://www.gnu.org/licenses/).
 
